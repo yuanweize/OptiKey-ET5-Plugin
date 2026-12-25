@@ -19,6 +19,9 @@
 - **严格的隐私不变量**：仅在易失性内存中实时分发数据，绝不记录、持久化或网络传输注视点坐标
 - **高韧性架构设计**：可中断的回调泵机制，具备有界停机超时与原生卡死工作线程安全隔离保护
 
+<p align="center"><a href="docs/adr/ADR-001-architecture-overview.zh-CN.md"><img src="docs/assets/architecture-zh-CN.svg" width="850" alt="眼动数据架构：本机 Tobii 运行时、ET5PointService、坐标映射与 OptiKey"></a></p>
+<p align="center"><sub>已记录的数据流与隐私边界。物理设备验证见 <a href="docs/project/STATUS.zh-CN.md">项目状态</a>。</sub></p>
+
 ---
 
 ## 运行环境要求 (Requirements)
