@@ -19,6 +19,9 @@ Designed for individuals with ALS/MND, locked-in syndrome, and severe motor disa
 - **Strict Privacy Invariant**: Real-time memory processing only; zero gaze logging, persistence, or telemetry
 - **Clean Architecture**: Interruptible callback pump with bounded shutdown and stuck-worker isolation
 
+<p align="center"><a href="docs/adr/ADR-001-architecture-overview.md"><img src="docs/assets/architecture-en.svg" width="850" alt="Gaze input architecture: local Tobii runtime, ET5PointService, coordinate mapping and OptiKey"></a></p>
+<p align="center"><sub>Documented data flow and privacy boundary. See <a href="docs/project/STATUS.md">verification status</a> for hardware validation.</sub></p>
+
 ---
 
 ## Requirements
