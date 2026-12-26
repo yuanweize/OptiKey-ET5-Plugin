@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="650" viewBox="0 0 1200 650" role="img" aria-label="Gaze input pipeline">
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6Z" fill="#67e8f9"/></marker><linearGradient id="bg" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#0b1322"/><stop offset="1" stop-color="#152a39"/></linearGradient></defs>
+<rect width="1200" height="650" rx="24" fill="url(#bg)"/>
+<g font-family="Inter, 'Noto Sans CJK SC', 'Segoe UI', sans-serif">
+<rect x="54" y="46" width="8" height="104" rx="4" fill="#67e8f9"/>
+<text x="84" y="78" fill="#8cb7c2" font-size="25" letter-spacing="2">OptiKey ET5 Plugin  /  Architecture</text>
+<text x="84" y="138" fill="#f5f7fb" font-size="58" font-weight="700">Gaze input pipeline</text>
+<g><rect x="54" y="182" width="506" height="132" rx="18" fill="#192337" stroke="#33445e" stroke-width="2"/><text x="79" y="218" fill="#67e8f9" font-size="21" font-weight="700">01</text><text x="79" y="259" font-size="34" fill="#f3f5fa" font-weight="700">Tobii Eye Tracker 5</text><text x="79" y="289" fill="#a8b7ce" font-size="23">USB gaze input</text></g><g><rect x="640" y="182" width="506" height="132" rx="18" fill="#192337" stroke="#33445e" stroke-width="2"/><text x="665" y="218" fill="#67e8f9" font-size="21" font-weight="700">02</text><text x="665" y="259" font-size="34" fill="#f3f5fa" font-weight="700">Tobii Experience</text><text x="665" y="289" fill="#a8b7ce" font-size="23">Local x64 runtime</text></g><g><rect x="54" y="354" width="506" height="132" rx="18" fill="#192337" stroke="#33445e" stroke-width="2"/><text x="79" y="390" fill="#67e8f9" font-size="21" font-weight="700">03</text><text x="79" y="431" font-size="34" fill="#f3f5fa" font-weight="700">ET5PointService</text><text x="79" y="461" fill="#a8b7ce" font-size="23">Callbacks · Coordinate mapping</text></g><g><rect x="640" y="354" width="506" height="132" rx="18" fill="#192337" stroke="#33445e" stroke-width="2"/><text x="665" y="390" fill="#67e8f9" font-size="21" font-weight="700">04</text><text x="665" y="431" font-size="34" fill="#f3f5fa" font-weight="700">OptiKey 4.x</text><text x="665" y="461" fill="#a8b7ce" font-size="23">Pointing &amp; selection · AAC</text></g>
+<g fill="none" stroke="#67e8f9" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)">
+<path d="M568 248 H630"/><path d="M890 318 V335 H304 V346"/><path d="M568 420 H630"/>
+</g>
+<rect x="54" y="524" width="1092" height="76" rx="14" fill="#153e42" stroke="#257d7f"/>
+<text x="600" y="571" text-anchor="middle" fill="#c0f7ef" font-size="30" font-weight="600">In-memory processing · No gaze logging · No telemetry</text>
+<text x="600" y="629" text-anchor="middle" fill="#a8b7ce" font-size="20">Architecture diagram · Hardware validation: see project status</text>
+</g></svg>
